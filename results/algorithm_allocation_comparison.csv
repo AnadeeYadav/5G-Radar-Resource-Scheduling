@@ -1,0 +1,13 @@
+Resource_Category,Allocated_Resources,Algorithm
+Communication,3,GA
+Radar Task 1,3,GA
+Radar Task 2,4,GA
+Radar Task 3,3,GA
+Radar Task 4,4,GA
+Radar Task 5,3,GA
+Communication,3,QIGA
+Radar Task 1,3,QIGA
+Radar Task 2,3,QIGA
+Radar Task 3,3,QIGA
+Radar Task 4,4,QIGA
+Radar Task 5,4,QIGA
